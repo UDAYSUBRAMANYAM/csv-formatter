@@ -1,16 +1,39 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+# 📘 README 3 — **CSV Formatter and Cleaner**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+👉 Repo: `csv-formatter`
 
-## React Compiler
+```md
+# CSV Formatter and Cleaner
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A web-based utility to clean, format, and convert CSV data into multiple formats such as Excel and JSON.
 
-## Expanding the ESLint configuration
+## 🔗 Live Demo
+https://udaysubramanyam.github.io/csv-formatter/
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📌 Overview
+This project helps users quickly transform raw CSV files into structured formats that are easier to analyze and reuse.
+
+## ✨ Features
+- Upload and parse CSV files
+- Clean and validate tabular data
+- Convert CSV to JSON and Excel formats
+- Supports manual and automated processing workflows
+
+## 🧠 Development Notes
+- This project was built as part of hands-on frontend learning and experimentation.
+- AI-assisted development tools (such as GPT-based systems) were used to accelerate prototyping, explore solution approaches, and assist with debugging, while all core logic, validations, and final implementations were reviewed and understood manually.
+- Focused on clean UI, API integration, and practical problem-solving.
+
+
+## 🛠 Tech Stack
+- JavaScript
+- HTML
+- CSS
+
+## ⚙️ Setup & Run Locally
+```bash
+git clone https://github.com/UDAYSUBRAMANYAM/csv-formatter.git
+open index.html
